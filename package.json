@@ -1,0 +1,20 @@
+{
+  "name": "inngest-ai",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "@inngest/ai": "^0.1.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "inngest": "^4.5.0",
+    "install": "^0.13.0"
+  }
+}
